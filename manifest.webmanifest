@@ -1,0 +1,10 @@
+{
+  "name": "Comicly — Discover Stories in Comics",
+  "short_name": "Comicly",
+  "description": "Read original graphic comics on Comicly. Explore imaginative stories and visual worlds.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101116",
+  "theme_color": "#101116",
+  "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
