@@ -207,7 +207,12 @@
 @keyframes introHandLetter{0%{opacity:0;transform:translate(-8px,18px) rotate(-10deg) scale(.78)}65%{opacity:1;transform:translate(2px,-3px) rotate(3deg) scale(1.06)}100%{opacity:1;transform:translate(0,0) rotate(0) scale(1)}}
 @keyframes introRedWrite{0%{opacity:0;transform:translate(52px,8px) rotate(18deg) scale(1.75)}55%{opacity:1;transform:translate(-5px,-5px) rotate(-7deg) scale(1.42)}78%{opacity:1;transform:translate(2px,1px) rotate(3deg) scale(1.27)}100%{opacity:1;transform:translate(0,0) rotate(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){.intro-comic span,.intro-ly span{opacity:1!important;transform:none!important;animation:none!important}}
-</style></head>
+</style><style id="support-card-internal-scroll">
+/* Keep the existing support card dimensions and appearance; scroll only its contents when needed. */
+.support-overlay{overflow:hidden!important;align-items:center!important}
+.support-modal{box-sizing:border-box;max-height:calc(100dvh - 44px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-gutter:auto}
+</style>
+</head>
 <body><div class="app">
 <header class="topbar"><div class="brand">comic<span>ly</span></div><div class="top-actions"><span class="counter" id="counter">01 / 08</span><button class="support-chip" id="supportChip" aria-label="Support Comicly"><span class="support-word" id="supportWord">Donate</span><span class="support-amount" id="supportAmount">$2</span></button><button class="icon-btn" id="thumbToggle" aria-label="Show page thumbnails" title="Pages">▦</button><button class="icon-btn" id="fullscreen" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button></div></header>
 <div class="progress"><span id="progress"></span></div>
