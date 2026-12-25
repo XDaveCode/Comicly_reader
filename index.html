@@ -192,6 +192,21 @@
 @keyframes introHeartbeat{0%,100%{transform:scale(1)}35%{transform:scale(1.13)}72%{transform:scale(.985)}}
 @keyframes introFadeOut{to{opacity:0;visibility:hidden;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){#introSplash{animation:introFadeOut .2s ease 1.2s forwards}.intro-comic span,.intro-ly span{opacity:1;transform:none;animation:none}.intro-swoop path{stroke-dashoffset:0;animation:none}.intro-logo{animation:none}}
+</style><style>
+/* Alternate handwritten logo treatment: larger, more expressive red ending */
+.intro-word{font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive!important;font-weight:700!important;letter-spacing:-.075em!important;font-size:clamp(68px,16vw,120px)!important}
+.intro-comic span{transform:translate(-8px,18px) rotate(-8deg) scale(.78)!important;transform-origin:50% 85%;animation-name:introHandLetter!important;animation-duration:.48s!important}
+.intro-comic span:nth-child(2){animation-delay:.36s!important;transform:translate(-8px,18px) rotate(7deg) scale(.78)!important}
+.intro-comic span:nth-child(3){animation-delay:.48s!important;transform:translate(-8px,18px) rotate(-5deg) scale(.78)!important}
+.intro-comic span:nth-child(4){animation-delay:.60s!important;transform:translate(-8px,18px) rotate(8deg) scale(.78)!important}
+.intro-comic span:nth-child(5){animation-delay:.72s!important;transform:translate(-8px,18px) rotate(-7deg) scale(.78)!important}
+.intro-ly{font-size:1.34em!important;margin-left:.015em!important;filter:drop-shadow(0 5px 8px rgba(255,65,88,.25))}
+.intro-ly span{font-weight:800!important;transform:translate(52px,8px) rotate(18deg) scale(1.75)!important;transform-origin:20% 85%;animation:introRedWrite .72s cubic-bezier(.16,.82,.2,1.18) forwards!important}
+.intro-ly span:nth-child(1){animation-delay:1.12s!important}
+.intro-ly span:nth-child(2){animation-delay:1.34s!important;transform:translate(52px,8px) rotate(-14deg) scale(1.75)!important}
+@keyframes introHandLetter{0%{opacity:0;transform:translate(-8px,18px) rotate(-10deg) scale(.78)}65%{opacity:1;transform:translate(2px,-3px) rotate(3deg) scale(1.06)}100%{opacity:1;transform:translate(0,0) rotate(0) scale(1)}}
+@keyframes introRedWrite{0%{opacity:0;transform:translate(52px,8px) rotate(18deg) scale(1.75)}55%{opacity:1;transform:translate(-5px,-5px) rotate(-7deg) scale(1.42)}78%{opacity:1;transform:translate(2px,1px) rotate(3deg) scale(1.27)}100%{opacity:1;transform:translate(0,0) rotate(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.intro-comic span,.intro-ly span{opacity:1!important;transform:none!important;animation:none!important}}
 </style></head>
 <body><div class="app">
 <header class="topbar"><div class="brand">comic<span>ly</span></div><div class="top-actions"><span class="counter" id="counter">01 / 08</span><button class="support-chip" id="supportChip" aria-label="Support Comicly"><span class="support-word" id="supportWord">Donate</span><span class="support-amount" id="supportAmount">$2</span></button><button class="icon-btn" id="thumbToggle" aria-label="Show page thumbnails" title="Pages">▦</button><button class="icon-btn" id="fullscreen" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button></div></header>
