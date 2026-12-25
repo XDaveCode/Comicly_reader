@@ -58,7 +58,24 @@
  box-shadow:0 8px 18px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.45)!important;
 }
 .support-modal .support-tab:active,.support-modal .support-method:active,.support-modal .support-amount:active{transform:translateY(-1px);transition-duration:180ms!important}
-@media(prefers-reduced-motion:reduce){.support-modal .support-tab,.support-modal .support-method,.support-modal .support-amount{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.support-modal .support-tab,.support-modal .support-method,.support-modal .support-amount{transition:none!important}}/* Consistent glass-button styling and blue selected-state glow */
+.support-modal .support-tab,.support-modal .support-choice,.support-modal .sponsor-choice,.support-modal .support-method{
+ background:rgba(255,255,255,.16)!important;
+ border:2px solid rgba(0,0,0,.82)!important;
+ color:#fff!important;font-weight:850!important;
+ text-shadow:0 1px 3px rgba(0,0,0,.7);
+ transition:transform 650ms cubic-bezier(.2,.75,.25,1),background 500ms ease,box-shadow 500ms ease,border-color 500ms ease!important;
+}
+.support-modal .support-choice *, .support-modal .sponsor-choice *{font-weight:800!important}
+.support-modal .support-tab.active,.support-modal .support-choice.selected,.support-modal .sponsor-choice.selected,.support-modal .support-method.active{
+ background:rgba(42,125,255,.30)!important;border-color:#8dc5ff!important;
+ box-shadow:0 0 8px #278cffaa,0 0 20px #278cff88,inset 0 0 12px #58a4ff55!important;
+}
+.support-modal .support-tab:hover,.support-modal .support-choice:hover,.support-modal .sponsor-choice:hover,.support-modal .support-method:hover{transform:translateY(-4px);background:rgba(255,255,255,.25)!important;box-shadow:0 8px 18px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.45)!important}
+.support-modal .support-tab.active:hover,.support-modal .support-choice.selected:hover,.support-modal .sponsor-choice.selected:hover,.support-modal .support-method.active:hover{background:rgba(42,125,255,.34)!important;box-shadow:0 0 9px #278cffbb,0 0 22px #278cff99,inset 0 0 12px #58a4ff66!important}
+.support-modal #supportTypeTitle,.support-modal .support-section>h3{font-weight:900!important}
+.support-modal .support-choice{font-size:18px;font-weight:900!important}
+
 
 .support-modal>*{position:relative;z-index:1}
 .support-tabs .support-tab,.support-method,.support-amount,.support-custom-row input{background:rgba(255,255,255,.10)!important;border-color:rgba(255,255,255,.26)!important;color:#fff!important}
